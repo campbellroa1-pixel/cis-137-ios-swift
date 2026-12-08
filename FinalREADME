@@ -1,0 +1,50 @@
+# FitTrack: Fitness Tracker
+
+##Overview
+FitTrack is a fitness tracking application developed using SwiftUI and Xcode. The purpose of the app is to help users organize their workouts, record exercise activity, and monitor their fitness progress.
+The application provides a simple interface where users can manage workouts, track completed exercises, and set personal fitness goals.
+
+## Features
+- Home Screen: Displays a welcome message, weekly workout activity, today's workout, and completed workout statistics.
+- Workout Management: Allows users to create, view, complete, and delete workouts.
+- Exercise Tracking: Stores exercise information, including muscle groups, sets, repetitions, and weight.
+- Progress Tracking: Displays completed workouts, workout history, and total weight lifted.
+- User Profile: Allows users to edit their profile name and adjust their weekly workout goal.
+- Data Persistence: Saves workout information, profile names, and weekly goals using UserDefaults.
+- Custom App Icon: Includes a custom FitTrack logo.
+
+## Application Architecture
+This project follows the Model-View-ViewModel (MVVM) architecture.
+
+## Model
+`WorkoutModel.swift`
+Contains the Workout and Exercise structures. These models store workout information and calculate exercise volume.
+
+## ViewModel
+`WorkoutViewModel.swift`
+Manages the application's data and logic. It handles adding, deleting, and completing workouts, calculating progress statistics, and saving information.
+
+## View
+`ContentView.swift`
+
+Contains the user interface, including the Home, Workouts, Progress, and Profile screens.
+
+## Technologies Used
+- Swift
+- SwiftUI
+- Xcode 12.4
+- UserDefaults
+- MVVM Architecture
+
+## Data Storage
+FitTrack uses UserDefaults to save workout information, the user's profile name, and weekly workout goals. This allows information to remain available when the application is closed and reopened.
+
+## Installation and Setup
+1. Clone or download this repository.
+2. Open the `FitTrack.xcodeproj` file in Xcode.
+3. Select an available iOS simulator or connected device.
+4. Press the Run button to build and launch the application.
+
+## Project Purpose
+The goal of this project was to apply the SwiftUI concepts learned throughout CIS-137, including building user interfaces, using MVVM architecture, managing application data, and implementing persistent storage.
+FitTrack demonstrates how these concepts can be combined to create a functional fitness tracking application.
